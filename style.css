@@ -1,0 +1,613 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*root variables colors*/
+:root{
+    --primary:rgb(202, 227, 238);
+    --secondary:rgb(233,67,47);
+    --white:rgb(255,255,255);
+    --info:rgb(53,168,223);
+--infoo:rgb(134,203,236);
+--aitel:rgb(236,30,37);
+--day:rgb(244,172,163);
+--found:rgb(21,125,102);
+--dream:rgb(158,143,233);
+--your:rgb(237,168,199);
+}
+
+body{
+    background-color: var(--primary);
+}
+
+/*navigation styling*/
+
+.container{
+    background-color: var(--secondary);
+    display: flex;
+ 
+    padding: 5px 5px 5px 5px;
+      justify-content: space-between;
+     padding-right: 40px;
+     padding-left: 20px;
+     color: var(--white);
+   
+
+    
+}
+.container h2{
+    margin-left: 10px;
+    color: var(--white);
+    margin-top: 5px;
+    
+   
+}
+.container p{
+    margin-left: 70px;
+    background-color:var(--info);
+    justify-content: space-between;
+    width: 10px;
+display: flex;
+}
+.mynet p{
+    width: 27px;
+}
+.mynet img{
+    margin-left: 50px;
+}
+.course img{
+    margin-left: 50px;  
+}
+.nof img{
+    margin-left: 50px;    
+}
+.alerts img{
+    margin-left: 50px;    
+
+}
+.switch img{
+    width: 110px;
+    height: 20px;
+  
+}
+select{
+    width: 20px;
+    height: 10px;
+    margin-left: 7px;
+    margin-top: 4px;
+    color: var(--white);
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+}
+.switch h4{
+    margin-left: 20px;
+}
+.sdrop
+{
+    display: flex;
+}
+.mdrop{
+    display: flex;
+}
+ul{
+    display: flex;
+    margin-left: 30px;
+   
+}
+li{
+    list-style: none;
+    
+}
+li a{
+    text-decoration: none;
+    color: var(--white);
+    margin-left: 20px;
+
+
+}
+
+.search input{
+width:320px;
+height: 30px;
+background-color: var(--white);
+margin-top: 10px;
+border-color: var(--white);
+border-radius: 6px; 
+ background-image: url(search.svg);
+ background-repeat: no-repeat;
+ margin-top:20px;
+}
+button{
+    border-radius: 20px;
+   height: 30px;
+   margin-top: 20px;
+   border-color: var(--white);
+
+}
+
+button a{
+    color: var(--secondary);
+}
+a{
+    text-decoration: none;
+}
+
+.me h4{
+    margin-left:10px;
+}
+.switch{
+    margin-top: 10px;
+}
+.me{
+    margin-top: 5px;
+}
+.all{
+    display: flex;
+  
+}
+/*end navigation styling*/
+
+
+/*column one styling*/
+.one{
+    margin-left: 30px;
+    display: block;
+}
+
+.image{
+    width: 300px;
+    height: 60px;
+background-image: url(innote.png);
+  
+}
+
+
+.image2 img{
+    height: 70px;
+   width: 70px;
+   margin-left: 127px;
+   border-radius: 100%;
+   margin-top: 1px;
+}
+.image2 h3{
+    margin-left: 100px;
+}
+.messaicon img{
+    margin-top: 35px;
+    margin-left: 143px;
+}
+.one a{
+    margin-left: 100px; 
+    color:var(--info);
+ 
+}
+.viewer{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.viewer img{
+    height: 30px;
+    margin-right: 10px;
+
+}
+.job{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.job img{
+    height: 30px;
+    margin-right: 10px;
+}
+.recruit{
+ display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.recruit img{
+height: 30px;
+}
+.offer{
+ display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.offer img{
+    margin-right: 10px;
+}
+.company{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.company img{
+    margin-right: 10px; 
+    width: 20px;
+    height: 30px;
+}
+.aitel{
+    background-image: url(kigali.jpg);
+    width: 300px;
+    height: 50px;
+  
+}
+.aitel img{
+    height: 37px;
+    width: 50px;
+    margin-left: px;
+  
+    margin-top: 30px;
+}
+.aitel h4{
+    color: var(--info);
+font-size: large;
+}
+.visitors{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.visitors img{
+    height: 30px;
+    margin-right: 10px;
+}
+.followers{
+ display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.followers img{
+    height: 30px;
+    margin-right: 10px;
+}
+.applicant{
+   display: flex;
+    margin-left: 50px;
+    margin-top: 30px;  
+}
+.applicant img{
+    height: 30px;
+    margin-right: 10px;
+}
+.create{
+    display: flex;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.create img{
+    height: 30px;
+    margin-right: 10px;
+}
+.me img{
+    height: 30px;
+    width: 40px;
+  
+    border-radius: 100%;
+    margin-top: 1px;
+}
+/*ending column one styling*/
+
+/* column two styling*/
+.two{
+    margin-left:30px;
+}
+.butt{
+    display: flex;
+}
+.foter{
+    display: flex;
+  
+    margin-left: 50px;
+}
+.foter img{
+    height: 15px;
+}
+.butt1 button{
+    height: 20px; 
+    width: 150px; 
+    background-color: var(--info);
+     border-color: var(--info); 
+     border-radius: 5px;
+     padding-left: 0px;
+    
+}
+.fdrop{
+    display: flex;
+}
+.two select{
+    color: var(--info);
+    background-color: var(--white);
+    border-color: var(--white);
+}
+.usdrop{
+    display: flex;
+}
+.combine1{
+    background-color: var(--white);
+    border-radius: 5px;
+    justify-content: center;
+    padding-left: 20px;
+    width: 550px;
+
+    height: 230px;
+    padding-top: 20px;
+}
+.found{
+    display: flex;
+    margin-top: 0px;
+    margin-left: 1px;
+}
+.butt1 img{
+  padding-left:30px ;
+}
+.combine2{
+    background-color: var(--white);
+    border-radius: 5px;
+    padding-left: 20px;  
+    width: 550px; 
+    height: 240px;
+    padding-top: 10px;
+}
+.line1{
+    width: 400px;
+    height: 2px;
+    border-radius: 1px;
+    background-color:rgb(128, 126, 126);
+    margin-left: 90px;
+}
+.line2{
+    width: 500px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: rgb(128, 126, 126);
+
+    margin-left:20px;
+}
+
+.line3{
+    width:500px;
+    height: 2px;
+    border-radius: 1px;
+    background-color:rgb(128, 126, 126);
+    margin-left:20px;
+}
+.three{
+    margin-left: 20px;
+}
+
+.allurgent{
+    display: flex;
+    font-size:x-small;
+    padding: 3px;
+    
+    width: 600px;
+}
+.airtelrw{
+    background-color: var(--white);
+    border-radius: 5px;
+   margin-right: 10px;
+    padding: 5px;
+}
+.twapela{
+background-color: var(--white);
+    border-radius: 5px;
+   margin-right: 10px;
+    padding: 5px;
+}
+.mpuzainc{
+  background-color: var(--white);
+    border-radius: 5px;
+   margin-right: 10px; 
+    padding: 5px; 
+}
+.allurgent button{
+    background-color: var(--info);
+    border-color: var(--info);
+   border-radius: 10px;
+   margin-left: 10px;
+   width: 150px;
+}
+.allurgent button a{
+    color: var(--white);
+}
+.home{
+    background-color: var(--white);
+    padding: 10px;
+    padding-top: 20px;
+    display: flex;
+    width: 540px;
+}
+.home img{
+    width: 30px;
+    height: 20px;
+    margin-left: 430px;
+}
+.havejob{
+    background-color: var(--white);
+    width: 560px;
+    padding-top: 20px;
+}
+.prot img{
+    width: 50px;
+    height: 30px;
+    border-radius: 100%;
+    margin-top: 7px;
+    margin-left: 20px;
+}
+.prot{
+    display: flex;
+   
+}
+.prot p{
+    margin-top: 10px;
+    margin-left: 20px;
+    color: rgb(124, 124, 124);
+}
+.yourfollower{
+    display: flex;
+    color: var(--infoo);
+}
+.yourfollower img{
+    width: 60px;
+    height: 20px;
+    margin-left: 70px;
+    margin-right: 0px;
+}
+.us1 img{
+    width: 60px;
+    height: 20px;
+    margin-left: 70px;
+    margin-right: 0px;
+}
+.us1{
+    display: flex;
+    color: var(--infoo);
+    margin-left: 10px;
+    width: 800px;
+}
+.us1 button{
+    width: 100px;
+    border-radius: 20px;
+    margin-right: 40px;
+    margin: 0px;
+    background-color: var(--infoo);
+    color: var(--white);
+    margin-left: 40px;
+    height: 20px;
+    border-color: var(--infoo);
+
+}
+.us1 p{
+    margin-left: 10px;
+}
+.us1 a{
+    color: var(--white);
+    justify-content: center;
+    font-size: large;
+}
+/*column three styling*/
+.closeairtel{
+    background-image: url(aiterl.png);
+    background-repeat: no-repeat;
+    height: 120px;
+   
+    width: 90px;
+}
+.closeairtel h4{
+    color: var(--aitel);
+   padding-top: 70px;
+   margin-left: 10px;
+}
+.close{
+   
+    display: flex;
+    width: 350px;
+    border-radius: 0px;
+   
+   
+}
+.close p{
+    margin-left: 1px;
+    margin-top: 20px;
+    font-size: small;
+}
+.three{
+   margin-left: 0px;
+}
+.allclose{
+    background-color: var(--white);
+    border-radius: 10px;
+}
+.star{
+    margin-left: 20px;
+}
+.star img{
+    margin-left: 150px;
+    width: 20px;
+    height: 20px;
+    background-color: var(--day);
+}
+.content{
+    font-size: smaller;
+    background-color: var(--white);
+    padding: 20px;
+    height: 548px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+.top{
+    display: flex;
+}
+.you{
+    background-color: var(--white);
+    height:240px;
+    font-size: small;
+    width: 200px;
+    padding-left: 5px;
+    color: var(--your);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 5px;
+}
+.you img{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.favourited{
+    background-color: var(--white);
+    margin-left: 3px;
+    border-radius: 5px;
+    height: 100px;
+    font-size: xx-small;
+}
+.jobsfav{
+    background-color: var(--info);
+    border-radius: 2px;
+    display: flex;
+    color: var(--white);
+
+}
+.jobsfav img{
+    color: var(--white);
+    width: 20px;
+}
+.jobsfav span{
+  margin-top: 5px;
+  margin-left: 2px;
+}
+.airtelrw .closeairtel{
+    background-image: url(aiterl.png);
+    background-repeat: no-repeat;
+    height: 80px;
+   margin-left: 60px;
+    width: 80px; 
+}
+.twapela img{
+    height: 90px;
+}
+.mpuzainc img{
+    height: 90px; 
+}
+.dream{
+    background-color: var(--dream);
+    height: 133px;
+    margin-top: 5px;
+    margin-left: 3px;
+    border-radius: 2px;
+}
+.drea img{
+    width: 150px;
+    height: 80px;
+    margin: 5px;
+}
+.drea{
+    background-color: var(--white);
+    margin: 5px;
+    height: 120px;
+    width: 160px;
+    font-size: small;
+}
